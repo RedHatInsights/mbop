@@ -1,6 +1,6 @@
 # Build the manager binary
 # Red Hat Hardened Images: https://access.redhat.com/documentation/en-us/red_hat_hardened_images
-FROM registry.access.redhat.com/hi/go:1.26.10-builder@sha256:be9e8bf2d6c5916da4645bc0c58bcd787a07be09f6ebaa316e13cbf2c7a7a72e AS builder
+FROM registry.access.redhat.com/hi/go:1.27.5-builder@sha256:61d391286a323f053a99b8731455b734830a938bf9be075920a660c190e85fea AS builder
 
 WORKDIR /workspace
 # Copy the Go Modules manifests
